@@ -165,7 +165,3 @@ Step 10 saves these files to `tableau_data/` for building a dashboard:
 - "Larger fire" means larger than the median fire (0.52 ha), not "dangerous".
 
 ---
-
-## Acknowledgements
-
-- Dataset: P. Cortez and A. Morais, *A Data Mining Approach to Predict Forest Fires using Meteorological Data*, via the UCI Machine Learning Repository.
